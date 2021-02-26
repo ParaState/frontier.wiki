@@ -1,3 +1,16 @@
+## Run ts-tests
+
+```
+git clone git@github.com:ParaState/frontier.git -b erc20-test
+cd frontier
+cargo build
+cd ts-tests
+npm install
+npm run test
+```
+
+## Run web3 tests
+
 ```
 git clone git@github.com:ParaState/frontier.git -b erc20-test
 cd frontier
@@ -10,8 +23,6 @@ cargo build --release
 ```
 
 ```
-cd frontier/ts-tests
-npm install
-npm run build
-npm run erc20
+cd frontier/web3
+./run.sh
 ```
