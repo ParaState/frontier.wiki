@@ -3,7 +3,18 @@
 ```
 git clone git@github.com:ParaState/frontier.git -b erc20-test
 cd frontier
-cargo build
+cargo build --release
+cd ts-tests
+npm install
+npm run test
+```
+
+- SSVM enable version
+```
+git clone git@github.com:ParaState/frontier.git -b ssvm
+cd frontier
+cargo build --release
+export LD_LIBRARY_PATH=`find ./ -name "libssvm-evmc.so" | xargs readlink -f | xargs dirname`
 cd ts-tests
 npm install
 npm run test
@@ -20,6 +31,19 @@ cargo build --release
   --validator \
   --execution=Native \
   --tmp
+```
+
+- SSVM enable version
+```
+git clone git@github.com:ParaState/frontier.git -b ssvm
+cd frontier
+cargo build --release
+cargo run --release --bin frontier-template-node -- \
+  --dev \
+  --validator \
+  --execution=Native \
+  --tmp \
+  --unsafe-ws-external
 ```
 
 ```
