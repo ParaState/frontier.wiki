@@ -48,5 +48,7 @@ cargo run --release --bin frontier-template-node -- \
 
 ```
 cd frontier/web3
-./run.sh
+npm install truffle-hdwallet-provider web3@1.3.3
+node send-tx.js
+node erc20.js
 ```
