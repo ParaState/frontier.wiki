@@ -119,7 +119,7 @@ cd frontier
 cargo run --release --bin frontier-template-node -- \
   --execution=Native \
   --base-path ./data \
-  --chain ./2021-04-22-spec-raw.json \
+  --chain ./specs/2021-04-22-spec-raw.json \
   --port 30333 \
   --rpc-port 9933 \
   --ws-port 9944 \
