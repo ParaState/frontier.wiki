@@ -176,4 +176,4 @@ We plan to open the validator set registration at (TBD Date). Here is the timeli
 * In the fourth month, the validator slots doubled, 80 validator slots opened
 * After the fifth month, the validator slots are set to unlimited. Try to accept validators as many as possible.
 
-To join the ParaState validator set, Fill this form (TBD) to submit your validator account. We'll announce the validator set at the beginning of each month.
+To join the ParaState validator set, Fill this form (TBD) to submit your validator account (sr25519). We'll announce the validator set at the beginning of each month.
