@@ -195,6 +195,8 @@ We'll transfer some token to your validator account so that you can set up your 
 
 ### Set Your Rotate Keys
 
+When you receive our notification about joining the Validator Set, we will delegate some tokens to your validator account. This will give your account permission to set your rotate keys.
+
 When you want to join the ParaState validator set, you need to follow these steps:
 
 - Restart your node with `--rpc-methods Unsafe` temporary for `author.rotateKeys()` RPC call.
