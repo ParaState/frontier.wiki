@@ -55,7 +55,7 @@ docker run -it --rm \
 We only support Ubuntu 18.04 and Ubuntu 20.04. Please use Ubuntu 18.04/20.04 to set up a machine.
 
 ```
-apt update 
+apt update
 apt install -y \
   software-properties-common \
   wget \
@@ -151,6 +151,8 @@ Follow [Add Keys to Keystore](https://substrate.dev/docs/en/tutorials/start-a-pr
     - `publicKey`: `<Your Raw ed25519 Key>` (eg. 0xb48004c6e1625282313b07d1c9950935e86894a2e4f21fb1ffee9854d180c781)
 - Navigate to `Accounts -> Accounts` and choose `Add account`. Use your mnemonic seed to create an account at your browser.
 
+[[images/guideline/add-account.png]]
+
 ### Request to Join Validator Set
 
 At the next step [Set Your Rotate Keys](#set-your-rotate-keys), you will need some balance at you validator account.
@@ -169,6 +171,8 @@ When you want to join the ParaState validator set, you need to follow these step
 
 - Copy the hex value result.
 - (**GET BALANCE BEFORE THIS STEP**) Navigate to `Developer -> Extrinsics`. Select the account you added from your mnemonic seed and choose `session` and `setKeys(keys, proof)`. Paste copied hex value (rotate keys) to keys field and set `0x00` to the proof field:
+
+[[images/guideline/set-keys.png]]
 
 - After setting keys, please file a request to become a ParaState Testnet validator. You'll be added to the validator set once our admin approves your request.
 
