@@ -1,4 +1,4 @@
-# ParaState Node Setup
+# ParaState Testnet Node Setup Guideline
 
 ## TOC
 
@@ -13,6 +13,7 @@
     + [Run ParaState Node](#run-parastate-node)
     + [Add Your Key to Your ParaState Node](#add-your-key-to-your-parastate-node)
     + [Request to Join Validator Set](#request-to-join-validator-set)
+    + [Set Your Rotate Keys](#set-your-rotate-keys)
   * [Join ParaState Validator Set](#join-parastate-validator-set)
 
 In this guide, you will learn how to set up a ParaState node to join our testnet. After that, you could submit a request to join the validator group.
@@ -139,7 +140,7 @@ Follow [Add Keys to Keystore](https://substrate.dev/docs/en/tutorials/start-a-pr
 - Go to [Polkadot-JS Apps UI](https://polkadot.js.org/apps/) and connect it to your node. (Reminder: You might need to restart your node with the `--unsafe-ws-external` flag to connect from a different host.)
 - Navigate to `Developer -> RPC Call` and choose `author` and `insertKey` with the following arguments for Aura key:
     - `keytype`: `aura`
-    - `suri`: `<Your Mnemonic>` (eg. clip organ olive upper oak void inject side suit toilet stick narrowly)
+    - `suri`: `<Your Mnemonic>` (eg. clip organ olive upper oak void inject side suit toilet stick narrow)
     - `publicKey`: `<Your Raw sr25519 Key>` (eg. 0x9effc1668ca381c242885516ec9fa2b19c67b6684c02a8a3237b6862e5c8cd7e)
 
 ![](https://substrate.dev/docs/assets/tutorials/private-network/private-network-apps-insert-key-aura.png)
@@ -148,8 +149,15 @@ Follow [Add Keys to Keystore](https://substrate.dev/docs/en/tutorials/start-a-pr
     - `keytype`: `gran`
     - `suri`: `<Your Mnemonic>` (eg. clip organ olive upper oak void inject side suit toilet stick narrow)
     - `publicKey`: `<Your Raw ed25519 Key>` (eg. 0xb48004c6e1625282313b07d1c9950935e86894a2e4f21fb1ffee9854d180c781)
+- Navigate to `Accounts -> Accounts` and choose `Add account`. Use your mnemonic seed to create an account at your browser.
 
 ### Request to Join Validator Set
+
+At the next step [Set Your Rotate Keys](#set-your-rotate-keys), you will need some balance at you validator account.
+Therefore, you need to fill this form (TBD) to submit your validator account (sr25519) before the next step.
+We'll transfer some token to your validator account so that you can set up your rotate keys.
+
+### Set Your Rotate Keys
 
 When you want to join the ParaState validator set, you need to follow these steps:
 
@@ -160,9 +168,7 @@ When you want to join the ParaState validator set, you need to follow these step
 ![](https://github.com/ParaState/frontier/raw/ssvm/docs/validator-set/images/rotateKeys.png)
 
 - Copy the hex value result.
-- Navigate to `Developer -> Extrinsics` and choose `session` and `setKeys(keys, proof)`. Paste copied hex value (rotate keys) to keys field and set `0x00` to the proof field:
-
-![](https://github.com/ParaState/frontier/raw/ssvm/docs/validator-set/images/setKeys.png)
+- (**GET BALANCE BEFORE THIS STEP**) Navigate to `Developer -> Extrinsics`. Select the account you added from your mnemonic seed and choose `session` and `setKeys(keys, proof)`. Paste copied hex value (rotate keys) to keys field and set `0x00` to the proof field:
 
 - After setting keys, please file a request to become a ParaState Testnet validator. You'll be added to the validator set once our admin approves your request.
 
