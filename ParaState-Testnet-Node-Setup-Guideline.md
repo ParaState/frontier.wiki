@@ -12,6 +12,7 @@
     + [Generate Your Own Keys](#generate-your-own-keys)
     + [Run ParaState Node](#run-parastate-node)
     + [Add Your Key to Your ParaState Node](#add-your-key-to-your-parastate-node)
+    + [Update Developer Settings](#update-developer-settings)
     + [Request to Join Validator Set](#request-to-join-validator-set)
     + [Set Your Rotate Keys](#set-your-rotate-keys)
   * [Join ParaState Validator Set](#join-parastate-validator-set)
@@ -152,6 +153,39 @@ Follow [Add Keys to Keystore](https://substrate.dev/docs/en/tutorials/start-a-pr
 - Navigate to `Accounts -> Accounts` and choose `Add account`. Use your mnemonic seed to create an account at your browser.
 
 [[images/guideline/add-account.png]]
+
+### Update Developer Settings
+
+- Go to [Polkadot-JS Apps UI](https://polkadot.js.org/apps/) and connect it to your node. (Reminder: You might need to restart your node with the `--unsafe-ws-external` flag to connect from a different host.)
+- Navigate to `Settings -> Developer` and paste the following json:
+
+```json
+{
+  "Address": "MultiAddress",
+  "LookupSource": "MultiAddress",
+  "Keys": "SessionKeys2",
+  "Account": {
+    "nonce": "U256",
+    "balance": "U256"
+  },
+  "Transaction": {
+    "nonce": "U256",
+    "action": "String",
+    "gas_price": "u64",
+    "gas_limit": "u64",
+    "value": "U256",
+    "input": "Vec<u8>",
+    "signature": "Signature"
+  },
+  "Signature": {
+    "v": "u64",
+    "r": "H256",
+    "s": "H256"
+  }
+}
+```
+
+[[images/guideline/settings.png]]
 
 ### Request to Join Validator Set
 
