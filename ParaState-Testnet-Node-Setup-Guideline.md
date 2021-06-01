@@ -98,7 +98,7 @@ You'll need your own keys to run a ParaState node. Follow [Generate Your Own Key
 ```bash
 # Install subkey tool
 curl https://getsubstrate.io -sSf | bash -s -- --fast
-cargo install --force subkey --git https://github.com/paritytech/substrate --version 2.0.0 --locked
+cargo install --force subkey --git https://github.com/paritytech/substrate --version 2.0.1 --locked
 
 # Generate a mnemonic and see the sr25519 key and address
 subkey generate --scheme sr25519
