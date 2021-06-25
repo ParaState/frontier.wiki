@@ -116,7 +116,7 @@ subkey inspect --scheme ed25519 "<Your Mnemonic>"
 The following scripts will start a ParaState node and connect to ParaState Testnet (2021-04-22):
 
 ```bash
-git clone https://github.com/ParaState/frontier.git
+git clone https://github.com/ParaState/frontier.git -b testnet-2021-04-22
 cd frontier
 cargo run --release --bin frontier-template-node -- \
   --execution=Native \
