@@ -1,4 +1,4 @@
-> This guideline is deprecated. Just for our deprecated testnet
+> This guideline is deprecated. Just for our deprecated testnet. Check the latest guideline [here](https://github.com/ParaState/frontier/wiki/ParaState-Testnet-Node-Setup-Guideline).
 
 ## TOC
 
