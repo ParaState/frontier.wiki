@@ -1,4 +1,4 @@
-# ParaState Testnet Node Setup Guideline
+> This guideline is deprecated. Just for our deprecated testnet
 
 ## TOC
 
