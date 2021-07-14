@@ -1,3 +1,5 @@
+> If you want the previous version of guideline (for ParaState Testnet 2021-04-22), check [here](https://github.com/ParaState/frontier/wiki/%5BDeprecated%5D-ParaState-Testnet-Node-Setup-Guideline-(for-ParaState-Testnet-2021-04-22)).
+
 ## ToC
 
 - [Setup a ParaState Node](#Setup-a-ParaState-Node)
